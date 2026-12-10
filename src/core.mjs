@@ -1,0 +1,1 @@
+export function transition(state,next) { const allowed={scheduled:['checked-in','cancelled'],'checked-in':['completed'],completed:[],cancelled:[]}; if(!allowed[state]?.includes(next)) throw new Error('Invalid transition'); return next; }
